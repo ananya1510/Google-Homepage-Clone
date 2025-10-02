@@ -1,6 +1,9 @@
+
 # Google-Homepage-Clone
 This project is a simple **Google Homepage Clone** built using **HTML and CSS** (with minimal JavaScript for functionality).  
 It replicates the design and layout of Google’s main search engine page.
+
+#DAY-1 BECOMING FULL STACK DEVELOPER
 
 ---
 
